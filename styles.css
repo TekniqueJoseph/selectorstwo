@@ -1,11 +1,17 @@
-body{
-    background-color: black;
+*{
     color: aliceblue;
     font-family: Arial, Helvetica, sans-serif;
+}
+body{
+      background-color: black;
 }
 a{
     color: aliceblue;
     display: block;
+}
+ul li:nth-last-child(3){
+    color: aqua;
+    font-weight: bold;
 }
 
 table{
@@ -38,4 +44,8 @@ form input{
     width: 84px;
     height: 24px;
     border-radius: 6px;
+}
+
+a:hover{
+  color: red;  
 }
