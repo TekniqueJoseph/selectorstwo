@@ -9,7 +9,7 @@ a{
     color: aliceblue;
     display: block;
 }
-ul li:nth-last-child(3){
+ul li:nth-child(2n+2){
     color: aqua;
     font-weight: bold;
 }
