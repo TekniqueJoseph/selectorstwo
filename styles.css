@@ -9,9 +9,11 @@ a{
     color: aliceblue;
     display: block;
 }
-ul li:nth-child(2n+2){
+input:disabled{
     color: aqua;
-    font-weight: bold;
+    border-radius: 24px;
+    /* font-weight: bold; */
+    background-color: mediumslateblue;
 }
 
 table{
